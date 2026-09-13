@@ -10,9 +10,6 @@ dist-ssr
 *.log
 npm-debug.log*
 
-# Secrets (never commit)
-.mcp.json
-
 # Supabase CLI local state
 supabase/.temp
 supabase/.branches
@@ -25,5 +22,3 @@ next-env.d.ts
 
 public/sw.js
 public/swe-worker-*.js
-
-.claude/

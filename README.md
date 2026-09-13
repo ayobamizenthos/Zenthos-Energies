@@ -12,4 +12,3 @@ Solar solutions store with a customer storefront and an admin dashboard.
 - Zustand
 - Recharts
 - PWA with web push notifications
-
